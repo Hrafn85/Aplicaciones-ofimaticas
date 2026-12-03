@@ -154,15 +154,13 @@ Las actualizaciones corrigen fallos o aplicaciones obsoletas cambiando el códig
 | Re Pág / Av Pág | Retroceder / avanzar página |
 | Bloq Num | Activa/desactiva el teclado numérico |
 
-**Combinaciones con Ctrl** (según los apuntes):
+**Combinaciones con Ctrl:**
 
-- `Ctrl+E` → seleccionar todo (en Office en español)
+- `Ctrl+E` → seleccionar todo
 - `Ctrl+X` → cortar
 - `Ctrl+F4` / `Ctrl+W` → cerrar
-- `Ctrl+S` → guardar
+- `Ctrl+G` → guardar (en Office en español; `Ctrl+S` es *subrayado*)
 - `Ctrl+Alt+Supr` → bloquear, cerrar sesión, administrador de tareas…
-
-> ⚠️ Matiz: en Office en **español** guardar es `Ctrl+G` y `Ctrl+S` es *subrayado*; `Ctrl+S` = guardar es la versión inglesa. En el examen, responde lo que dicen los apuntes.
 
 ## 1.7 Colocación de los dedos
 
