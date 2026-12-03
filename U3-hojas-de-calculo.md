@@ -146,7 +146,7 @@ Al escribir el nombre, Excel sugiere funciones; se completa con **Tab**.
 | Categoría | Función | Qué devuelve |
 |---|---|---|
 | Matemáticas | `SUMA(x;y)` | Suma |
-| | `RESTA(x;y)` *(según apuntes)* | Resta |
+| | `=A1-B1` (operador `-`) | Resta (no existe función RESTA) |
 | | `PRODUCTO(rango)` | Multiplicación |
 | | `POTENCIA(x;y)` | x elevado a y |
 | | `COCIENTE(x;y)` | División entera x / y |
@@ -165,8 +165,6 @@ Al escribir el nombre, Excel sugiere funciones; se completa con **Tab**.
 | | `MAYUSC(texto)` | Pasa a mayúsculas |
 | | `REPETIR(texto;n)` | Repite el texto n veces |
 | Lógica | `SI(condición;verdadero;falso)` | Un resultado u otro según la condición |
-
-> ⚠️ En Excel real **no existe** `RESTA`; se resta con `=A1-B1`. Los apuntes la incluyen: tenlo en cuenta en el examen.
 
 ### Función SI y operadores
 
